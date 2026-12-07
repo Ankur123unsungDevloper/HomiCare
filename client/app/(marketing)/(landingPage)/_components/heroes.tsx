@@ -112,7 +112,7 @@ export default function Hero() {
             <div className="relative aspect-square w-full max-w-162.5">
               <div className="absolute inset-0">
                 <img
-                  src="/images/homicare-hero.png"
+                  src="/heroes/homicare-hero.png"
                   alt="HomiCare domestic care"
                   className="h-full w-full object-contain"
                 />
